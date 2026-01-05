@@ -1,0 +1,120 @@
+/* RESET & BASE */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Roboto', Arial, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #f4f6f8, #dce7ff);
+  color: #333;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* HEADER */
+header {
+  background: #1f2937;
+  color: white;
+  padding: 25px 20px;
+  text-align: center;
+  animation: fadeIn 1s ease-in-out;
+}
+header h1 {
+  font-size: 2rem;
+  margin-bottom: 5px;
+}
+header p {
+  color: #cbd5e1;
+  font-size: 1rem;
+}
+
+/* SEARCH BAR */
+#searchContainer {
+  margin: 20px auto;
+  text-align: center;
+}
+#searchInput {
+  padding: 12px 20px;
+  width: 50%;
+  border-radius: 25px;
+  border: 1px solid #ccc;
+  transition: 0.3s;
+}
+#searchInput:focus {
+  border-color: #3b82f6;
+  outline: none;
+  box-shadow: 0 0 10px rgba(59,130,246,0.3);
+}
+
+/* MAIN & TABLE */
+main {
+  padding: 20px 30px;
+  flex: 1;
+}
+h2 {
+  margin-bottom: 15px;
+  font-size: 1.5rem;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+th, td {
+  padding: 12px 15px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+th {
+  background: #3b82f6;
+  color: white;
+  font-weight: 600;
+}
+
+tr:nth-child(even) {
+  background: #f9fafb;
+}
+
+tr:hover {
+  background: #dbeafe;
+  transform: scale(1.02);
+  cursor: pointer;
+}
+
+/* CATEGORY BADGES */
+.badge {
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 0.8rem;
+  color: #fff;
+  font-weight: 500;
+}
+.Fiction { background: #ef4444; }
+.Science { background: #10b981; }
+.Math { background: #f59e0b; }
+.History { background: #3b82f6; }
+
+/* FOOTER */
+footer {
+  margin-top: 40px;
+  text-align: center;
+  padding: 15px;
+  background: #e5e7eb;
+  color: #374151;
+  font-size: 0.9rem;
+}
+
+/* ANIMATIONS */
+@keyframes fadeIn {
+  0% { opacity: 0; transform: translateY(-20px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
